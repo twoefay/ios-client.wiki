@@ -3,4 +3,4 @@ The following wiki contains information regarding the Twoefay two factor authent
 
 * [APN Notes](https://github.com/twoefay/ios-client/wiki/Notes)
 
-* [TouchID Demo](https://github.com/twofat/touchID-demo)
+* [TouchID Demo](https://github.com/twoefay/touchID-demo)
