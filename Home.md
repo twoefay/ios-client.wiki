@@ -4,3 +4,5 @@ The following wiki contains information regarding the Twoefay two factor authent
 * [APN Notes](https://github.com/twoefay/ios-client/wiki/APN-Notes)
 
 * [TouchID Demo](https://github.com/twoefay/touchID-demo)
+
+* [APN Documentation](https://developer.apple.com/library/ios/documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/Chapters/ApplePushService.html)
